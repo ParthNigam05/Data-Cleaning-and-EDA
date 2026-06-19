@@ -23,14 +23,7 @@ This repository contains beginner-friendly data cleaning and exploratory data an
 * Basic Visualization
 * Statistical Analysis
 
-## Repository Structure
 
-```bash
-├── Heart.ipynb
-├── Insurance.ipynb
-├── heart.csv
-├── insurance.csv
-```
 
 ## Purpose
 
